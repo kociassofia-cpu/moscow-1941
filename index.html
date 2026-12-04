@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Рубежи под Москвой, 1941</title>
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#ebe2c6;--bg:#bfb28c;--ink:#1c1a16;--red:#9b1c1c;--green:#3f5a2c;--gold:#a9832a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+::selection{background:var(--red);color:#fff}
+body{margin:0;background:var(--bg) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/><feColorMatrix values='0 0 0 0 .25 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .16 0'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>");color:var(--ink);font:18px/1.6 "PT Serif",Georgia,serif}
+h1,h2,h3{font-family:"Old Standard TT","PT Serif",Georgia,serif}
+header{background:var(--paper);text-align:center;border-top:8px solid var(--ink);border-bottom:3px double var(--ink);padding:18px 20px 16px;position:relative}
+header:before,header:after{content:"★ ★ ★";position:absolute;top:50%;transform:translateY(-50%);color:var(--red);font-size:18px;letter-spacing:6px}
+header:before{left:24px}header:after{right:24px}@media(max-width:800px){header:before,header:after{display:none}}
+header .line{font-size:13px;letter-spacing:3px;text-transform:uppercase;border-bottom:1px solid var(--ink);border-top:1px solid var(--ink);padding:4px 0;margin:0 auto 10px;max-width:640px}
+header h1{margin:0;font-size:clamp(32px,6.4vw,66px);text-transform:uppercase;letter-spacing:3px;line-height:1.05}
+header p{margin:8px 0 0;color:var(--red);font-style:italic}
+nav{display:flex;flex-wrap:wrap;justify-content:center;background:var(--ink);position:sticky;top:0;z-index:5;box-shadow:0 3px 10px rgba(0,0,0,.35)}
+nav button{background:none;border:0;color:var(--paper);font:700 14px "Old Standard TT",serif;letter-spacing:1px;text-transform:uppercase;padding:12px 15px;cursor:pointer;border-bottom:3px solid transparent}
+nav button:hover{color:#fff;background:#33302a}nav button.on{background:var(--red);color:#fff;border-bottom-color:#f1d98a}
+main{max-width:1180px;margin:20px auto;padding:26px 24px;background:var(--paper);box-shadow:0 0 0 1px var(--ink),0 0 0 6px var(--paper),0 0 0 7px var(--ink),0 14px 40px rgba(0,0,0,.4)}
+section{display:none}section.on{display:block;animation:fi .45s ease}@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+h2{text-transform:uppercase;letter-spacing:2px;text-align:center;border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 0;font-size:30px;position:relative;margin:0 0 24px}
+h2:after{content:"✦";position:absolute;left:50%;bottom:-13px;transform:translateX(-50%);background:var(--paper);padding:0 10px;color:var(--red);font-size:18px}
+.paper{border:1px solid var(--ink);padding:18px 22px;background:rgba(255,255,255,.18);box-shadow:3px 3px 0 rgba(28,26,22,.18)}
+.paper h3{color:var(--red);margin-top:0}.hint{color:#5b5240;font-size:15px;font-style:italic;text-align:center}
+.lead:first-letter{font:700 3.4em/.8 "Old Standard TT",serif;float:left;padding:6px 8px 0 0;color:var(--red)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:stretch}@media(max-width:820px){.hero{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:var(--ink);color:var(--paper);text-align:center;padding:14px 8px;border-bottom:4px solid var(--red)}
+.stat b{display:block;font:700 34px "Old Standard TT",serif;color:#f1d98a}.stat span{font-size:13px;line-height:1.3;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{cursor:pointer;border:1px solid var(--ink);padding:12px;background:rgba(255,255,255,.18);box-shadow:3px 3px 0 rgba(28,26,22,.18);transition:.18s}
+.card:hover{transform:translate(-2px,-3px);box-shadow:6px 7px 0 rgba(28,26,22,.28);background:#f1e9cf}
+.card h3{margin:10px 0 2px;color:var(--red)}.card small{color:#4a4233}
+.big{text-align:center;padding:22px 10px}.big .ic{font-size:34px;color:var(--red)}
+.ph{position:relative;background:repeating-linear-gradient(45deg,#cbbf9d,#cbbf9d 8px,#c2b58f 8px,#c2b58f 16px);border:1px solid var(--ink);aspect-ratio:4/3;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;position:relative;filter:grayscale(1) contrast(1.1) sepia(.25)}
+.ph span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;color:#6a5d3f;font-size:13px}
+.tl{display:flex;overflow-x:auto;border-top:3px double var(--ink);margin-top:46px;padding-bottom:10px}
+.ev{min-width:150px;text-align:center;cursor:pointer;padding:0 6px;font-size:16px}
+.ev:before{content:"";display:block;width:16px;height:16px;background:var(--ink);border:3px solid var(--paper);outline:1px solid var(--ink);border-radius:50%;margin:-11px auto 10px;transition:.2s}
+.ev b{color:var(--red);display:block;font-family:"Old Standard TT",serif}.ev.on:before,.ev:hover:before{background:var(--red);transform:scale(1.35)}
+.btn{background:var(--ink);color:var(--paper);border:0;padding:8px 16px;font:inherit;cursor:pointer;margin-top:8px}.btn:hover{background:var(--red)}
+.btn.l{background:var(--paper);color:var(--ink);border:1px solid var(--ink);padding:5px 12px;margin:0}.btn.l:hover{background:#fff}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}@media(max-width:900px){.mapgrid{grid-template-columns:1fr}}
+.bar{background:var(--ink);color:var(--paper);padding:10px 14px;margin-bottom:8px}.bar .d{font:700 19px "Old Standard TT",serif;color:#f1d98a}.bar .t{font-size:15px;min-height:46px}
+.row{display:flex;align-items:center;gap:10px}.row input[type=range]{flex:1;accent-color:var(--red)}
+.steps{display:flex;justify-content:space-between;font-size:11px;color:#b9ae8c}
+.tools{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:8px 0;font-size:15px}
+.tools input[type=search]{padding:6px 10px;border:1px solid var(--ink);background:var(--paper);font:inherit;width:180px}
+.mapw{position:relative;background:#f0e7ca;border:2px solid var(--ink);box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 5px var(--ink),inset 0 0 60px rgba(120,95,40,.35);overflow:hidden;touch-action:none;cursor:grab}
+.mapw.drag{cursor:grabbing}svg{display:block;width:100%;height:auto;user-select:none}
+.zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:4px;z-index:2}.zoom button{width:34px;height:34px;border:1px solid var(--ink);background:var(--paper);font:700 18px Georgia;cursor:pointer}.zoom button:hover{background:var(--ink);color:var(--paper)}
+.mini{position:absolute;left:10px;bottom:10px;width:70px;height:83px;border:2px solid var(--ink);background:rgba(235,226,198,.9);z-index:2}.mini i{position:absolute;border:2px solid var(--red);background:rgba(155,28,28,.15)}.mini b{position:absolute;width:6px;height:6px;background:var(--ink);border-radius:50%;transform:translate(-3px,-3px)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--paper);font-size:13px;padding:4px 9px;display:none;z-index:3;white-space:nowrap}
+.pt{cursor:pointer}.pt .dot{stroke:#f0e7ca;stroke-width:2.5}.pt:hover .dot{r:12}
+.pt text{fill:var(--ink);font:bold 13px "Old Standard TT",serif;paint-order:stroke;stroke:#f0e7ca;stroke-width:3.5px}
+.pt.evn text{fill:#5a1010;font:italic 12px "PT Serif",serif}
+.halo{fill:none;stroke:var(--red);stroke-width:2;opacity:0}.pt.on .halo{opacity:1;animation:pulse 1.6s infinite}@keyframes pulse{0%{r:11;opacity:.9}100%{r:26;opacity:0}}
+.sm text{fill:#4a4233;font:italic 11px "PT Serif",serif;paint-order:stroke;stroke:#f0e7ca;stroke-width:3px}
+.flow{stroke-dasharray:14 9;animation:fl 1.4s linear infinite}@keyframes fl{to{stroke-dashoffset:-23}}.fade{transition:opacity .5s}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:8px}.leg i{display:inline-block;width:24px;border-top:3px solid;vertical-align:middle;margin-right:5px}
+.leg b{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:middle;margin-right:5px;outline:1px solid var(--ink)}
+.quiz .q{font:700 20px "Old Standard TT",serif;margin:0 0 12px}.quiz .o{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 14px;background:rgba(255,255,255,.3);border:1px solid var(--ink);font:inherit;cursor:pointer}
+.quiz .o:hover{background:#fff}.quiz .o.ok{background:#c9d8b6;border-color:var(--green)}.quiz .o.no{background:#e3b7b2;border-color:var(--red)}
+.quiz .pr{height:6px;background:#cbbf9d;margin-bottom:14px}.quiz .pr i{display:block;height:100%;background:var(--red);transition:.3s}
+.hb{border-left:5px solid var(--red);padding:6px 14px;margin:14px 0;background:rgba(255,255,255,.25)}.hb.g{border-left-color:var(--gold)}
+.hb h4{margin:0 0 4px;font:700 14px "Old Standard TT",serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--red)}.hb.g h4{color:#7a5d12}.hb p{margin:0}
+.hs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}.hs span{background:var(--ink);color:var(--paper);font-size:13px;padding:2px 9px}
+table.cmp{width:100%;border-collapse:collapse;font-size:16px;margin:10px 0}table.cmp th,table.cmp td{border:1px solid var(--ink);padding:7px 10px;text-align:left}table.cmp th{background:var(--ink);color:var(--paper);font-family:"Old Standard TT",serif;letter-spacing:1px}table.cmp td:first-child{font-weight:700}
+.tbox{overflow-x:auto}
+ul{padding-left:20px}li{margin:6px 0}
+#m{position:fixed;inset:0;background:rgba(20,18,12,.82);display:none;align-items:center;justify-content:center;z-index:10;padding:14px}#m.on{display:flex}
+#mc{max-width:720px;width:100%;max-height:92vh;overflow:auto;background:var(--paper);animation:fi .3s}
+.x{float:right;background:var(--red);color:#fff;border:0;padding:6px 12px;font:inherit;cursor:pointer}
+.top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;background:var(--red);color:#fff;border:2px solid var(--paper);font-size:20px;cursor:pointer;display:none;z-index:6}
+footer{padding:20px;text-align:center;color:var(--ink);font-size:14px}
+.yp-note{border:1px solid #1c1a16;padding:12px 18px;margin-bottom:18px;background:rgba(255,255,255,.18);font-size:16px}
+@media print{nav,.zoom,.top{display:none}section{display:block!important}}
+</style></head><body>
+<header><div class="line">Битва за Москву · 1941–1942</div><h1>Рубежи под Москвой</h1><p>Города, принявшие удар врага · октябрь 1941 – январь 1942</p></header>
+<nav id="nav"></nav>
+<main>
+<section id="home"><h2>О проекте</h2>
+<div class="hero"><div class="paper"><p class="lead">Осенью 1941 года вермахт начал операцию «Тайфун» — наступление на Москву. На подступах к столице врага встретила цепь городов: от Волоколамска и Клина на северо-западе до Тулы и Серпухова на юге. Каждый рубеж выиграл время, выматывал наступавших и готовил контрнаступление.</p>
+<p class="hint" style="text-align:left">Выберите раздел в меню. На карте двигайте ползунок дат, в разделе «Герои» читайте о подвиге каждого, в разделе «Техника» — о её значении в битве, а в конце проверьте себя в викторине. Все источники собраны в разделе «Архив».</p>
+<button class="btn" onclick="show('maps')">Открыть карту →</button></div>
+<div class="stats"><div class="stat"><b data-n="676">0</b><span>км противотанковых рвов проложили москвичи</span></div><div class="stat"><b data-n="350">0</b><span>км — фронт врага у Тулы к 5 декабря</span></div><div class="stat"><b data-n="66">0</b><span>дней длились бои за Наро-Фоминск</span></div><div class="stat"><b data-n="17000">0</b><span>школьников делали снаряжение в мастерских</span></div></div></div>
+<div class="grid" id="hg" style="margin-top:22px"></div></section>
+<section id="time"><h2>Хронология</h2><p class="hint">Нажмите на событие. Если оно есть на карте, появится кнопка перехода.</p><div class="tl" id="tl"></div><div class="paper" id="tlbox">Выберите событие на шкале.</div></section>
+<section id="maps"><h2>Карта рубежей</h2>
+<p class="hint">Двигайте ползунок или нажмите «Автопоказ». Колесо мыши и кнопки — масштаб, перетаскивание — сдвиг. Линии обороны и стрелки схематичны, положение звёздочек ориентировочное.</p>
+<div class="mapgrid"><div>
+<div class="bar"><div class="d" id="sd"></div><div class="t" id="st"></div><div class="row"><button class="btn l" id="play">▶ Автопоказ</button><input type="range" id="sl0" min="0" max="7" value="0"></div><div class="steps"><span>30 сент.</span><span>18 окт.</span><span>24 окт.</span><span>23 нояб.</span><span>27 нояб.</span><span>5 дек.</span><span>11 дек.</span><span>26 дек.</span></div></div>
+<div class="tools"><input type="search" id="q" list="dl" placeholder="Найти город…"><datalist id="dl"></datalist>
+<label><input type="checkbox" id="mc_c" checked> Города</label><label><input type="checkbox" id="mc_e" checked> События</label><label><input type="checkbox" id="mc_a" checked> Стрелки</label><label><input type="checkbox" id="mc_l" checked> Обороны</label><label><input type="checkbox" id="mc_w" checked> Реки и шоссе</label></div>
+<div class="mapw" id="mw"><svg id="svg" viewBox="0 0 760 900"></svg><div class="zoom"><button id="zi">+</button><button id="zo">−</button><button id="zr">⌂</button></div><div class="mini"><b id="mb"></b><i id="mv"></i></div><div class="tip" id="tip"></div></div>
+<div class="leg"><span><b style="background:#9b1c1c"></b>захвачен</span><span><b style="background:#3f5a2c"></b>освобождён / контрудар</span><span><b style="background:#a9832a"></b>город держится</span><span>★ место события</span><span><i style="border-top-style:dashed"></i>1-я Можайская линия</span><span><i style="border-top-style:dotted"></i>2-я полоса</span><span><i style="border-color:#9b1c1c;border-top-style:dotted"></i>предел продвижения (схема)</span></div>
+</div><div class="paper" id="mapbox">Нажмите на город или событие на карте, чтобы прочитать о сражении.</div></div></section>
+<section id="cities"><h2>Города и сражения</h2><p class="hint">Все города вместе. Нажмите на карточку, чтобы прочитать о сражении.</p><div class="grid" id="cg"></div></section>
+<section id="heroes"><h2>Герои и командиры</h2><p class="hint">Нажмите на карточку: подвиг и значение в битве за Москву.</p><div class="grid" id="hgd"></div></section>
+<section id="tech"><h2>Техника и вооружение</h2><p class="hint">Нажмите на карточку: что это за техника и какую роль она сыграла в битве за Москву.</p>
+<div class="paper" style="margin-bottom:20px"><h3>Силы сторон к началу контрнаступления</h3><div class="tbox"><table class="cmp"><tr><th>Показатель</th><th>Красная Армия</th><th>Группа армий «Центр»</th></tr>
+<tr><td>Личный состав</td><td>более 1,1 млн человек</td><td>1708 тыс. человек</td></tr>
+<tr><td>Орудия и миномёты</td><td>7652</td><td>около 13 500</td></tr>
+<tr><td>Танки</td><td>774 (в т. ч. 222 тяжёлых и средних)</td><td>1170</td></tr>
+<tr><td>Самолёты</td><td>около 1000</td><td>615</td></tr>
+<tr><td>Установки реактивной артиллерии</td><td>415</td><td>—</td></tr></table></div></div>
+<div class="grid" id="tg"></div></section>
+<section id="sig"><h2>Значение рубежей</h2><div class="paper" id="sigbox"></div></section>
+<section id="kids"><h2>Дети и подростки</h2><div class="paper" id="kidbox"></div></section>
+<section id="quiz"><h2>Проверь себя</h2><div class="paper quiz" id="qz"></div></section>
+<section id="arch"><h2>Архив и источники</h2><div class="paper"><h3>Фотоархив</h3><div class="grid" id="ag2"></div></div>
+<div class="paper" style="margin-top:16px"><h3>Общие источники</h3><ul id="sl"></ul></div></section>
+</main>
+<footer>Автор: Кочиаш София, 2026 год.</footer>
+<button class="top" id="top" title="Наверх">↑</button>
+<div id="m"><div id="mc" class="paper"></div></div>
+<script>
+const TL=[
+{d:"30 сентября 1941",t:"Начало битвы за Москву",x:"Начало Московской битвы.",s:0},
+{d:"4–11 октября",t:"Мценск",x:"4-я танковая бригада М. Е. Катукова вела бои под Мценском против 2-й танковой группы Гудериана, действуя из танковых засад. 11 ноября приказом НКО № 337 бригада стала 1-й гвардейской танковой — первой в танковых войсках Красной Армии."},
+{d:"10–30 октября",t:"Можайско-Малоярославецкая операция",x:"Оборонительная операция Западного фронта на Можайской линии."},
+{d:"12–27 октября",t:"Оборона Волоколамска",x:"Волоколамск оборонялся с 12 по 27 октября."},
+{d:"12–18 октября",t:"Бои за Можайск",x:"Упорные бои закончились прорывом обороны. К 18:00 18 октября Можайск был захвачен.",s:1},
+{d:"21 октября",t:"Наро-Фоминск",x:"Начались оборонительные бои в районе Наро-Фоминска."},
+{d:"24 октября – 5 декабря",t:"Тульская оборонительная операция",x:"23 октября городской комитет обороны постановил строить укрепления и мобилизовать жителей. Тула не была взята.",s:2},
+{d:"16 ноября",t:"Дубосеково",x:"Бой у разъезда Дубосеково, в 7 км от Волоколамска: 4-я рота 2-го батальона 1075-го стрелкового полка 316-й стрелковой дивизии. Число участников и подбитых танков в источниках различается.",s:3},
+{d:"17–18 ноября",t:"316-я дивизия — гвардейская",x:"17 ноября 316-я стрелковая дивизия награждена орденом Красного Знамени, 18 ноября преобразована в 8-ю гвардейскую. 18 ноября у деревни Гусенёво погиб генерал И. В. Панфилов."},
+{d:"23–24 ноября",t:"Клин и Солнечногорск",x:"3-я танковая группа вермахта захватила Клин 23 ноября и Солнечногорск 24 ноября.",s:3},
+{d:"27–30 ноября",t:"Контрудар под Каширой",x:"1-й гвардейский кавалерийский корпус П. А. Белова с 112-й танковой дивизией, 9-й танковой бригадой и 173-й стрелковой дивизией нанёс контрудар по 2-й танковой армии Гудериана и отбросил её на 10–15 км. Каширский район очищен 4 декабря.",s:4},
+{d:"27–29 ноября",t:"Зоя Космодемьянская",x:"В ночь на 27 ноября Зоя Космодемьянская участвовала в поджоге домов в деревне Петрищево, была схвачена и 29 ноября казнена."},
+{d:"1–5 декабря",t:"Наро-Фоминская операция",x:"Оборонительная операция; основную тяжесть вынесла 1-я гвардейская мотострелковая дивизия.",s:3},
+{d:"5–6 декабря",t:"Контрнаступление",x:"Начало контрнаступления под Москвой. Тульская оборонительная операция завершилась 5 декабря. К этому времени у советских войск было 774 танка и 415 установок реактивной артиллерии.",s:5},
+{d:"9–11 декабря",t:"Венёв и Истра",x:"9 декабря в ходе Тульской наступательной операции освобождён Венёв. К исходу 11 декабря очищена от врага Истра.",s:6},
+{d:"13–19 декабря",t:"Рейд Доватора",x:"13 декабря корпус Доватора ушёл в рейд по тылам врага. 19 декабря у деревни Палашкино гвардии генерал-майор Л. М. Доватор смертельно ранен."},
+{d:"17–18 декабря",t:"Гибель Лавриненко",x:"На подступах к Волоколамску погиб танкист Д. Ф. Лавриненко. Дата в источниках указана как 17 или 18 декабря."},
+{d:"20 декабря",t:"Освобождён Волоколамск",x:"20 декабря немецкие войска выбиты из Волоколамска."},
+{d:"26 декабря",t:"Освобождён Наро-Фоминск",x:"Войска 33-й армии генерала М. Г. Ефремова полностью освободили город.",s:7},
+{d:"23 января 1942",t:"Область очищена",x:"Московская область освобождена от врага."}];
+const CITIES=[
+{n:"Волоколамск",lat:56.03,lon:35.96,img:"img/volokolamsk.webp",
+ battle:["Оборона города: 12–27 октября 1941 года.","16 ноября 2-я танковая дивизия вермахта атаковала позиции у разъезда Дубосеково; здесь держала оборону 316-я дивизия генерала И. В. Панфилова.","Взвод панфиловцев подбил 18 из 50 танков (местные публикации), 18 ноября 11 сапёров остановили 20 танков и уничтожили 11. В других источниках говорят «около двух десятков танков»: число и детали боя различаются.","Район освобождался с 18 декабря; 20 декабря немецкие войска выбиты из Волоколамска."],
+ forces:"Советские: 316-я сд (Панфилов) в составе 16-й армии К. К. Рокоссовского; 1-я гв. танковая бригада Катукова, кавалерия Доватора. Немецкие: 2-я танковая дивизия вермахта.",src:"volok-go.ru; history.ru; historynetwork.ru; guraran.ru"},
+{n:"Клин",lat:56.33,lon:36.73,img:"img/klin.jpg",
+ battle:["Клин входил в вторую полосу Можайской линии (Клин – Истринское водохранилище – Истра).","23 ноября 3-я танковая группа вермахта захватила город, 24 ноября — Солнечногорск."],
+ forces:"Немецкие: 3-я танковая группа.",src:"ru.wikipedia.org (Битва за Москву)"},
+{n:"Дмитров",lat:56.35,lon:37.52,img:"img/dmitrov.jpg",
+ battle:["Бои под Дмитровом входили в общую операцию контрнаступления под Москвой."],
+ forces:"Данные уточняются.",src:"mosreg.ru"},
+{n:"Истра",lat:55.91,lon:36.86,img:"img/istra.jpeg",
+ battle:["Немецкое наступление на Истринском направлении началось 16 ноября 1941 года.","Советские войска обороняли город и его окраины у деревень Рычково и Трусово.","Снегири и 41-й км Волоколамского шоссе держала дивизия Белобородова.","К исходу 11 декабря город полностью очищен от врага; весь район освобождён к 17 декабря."],
+ forces:"Советские: дивизия Белобородова, части 16-й армии.",src:"istra-adm.ru; cgemo-istra.ru; mosreg.ru"},
+{n:"Одинцово",lat:55.68,lon:37.28,img:"img/odintsovo.jpg",
+ battle:["Одинцовская земля входила в Можайскую линию обороны — последний рубеж на пути к Москве.","27 октября бои у Кубинки остановили немецкое наступление в 63 км от столицы.","1 декабря немцы прорвали оборону на флангах 33-й армии, форсировали Нару и вышли к дороге Наро-Фоминск — Кубинка; 3 декабря удар пришёлся на Голицыно.","Акулово — крайняя точка продвижения немцев на Наро-Фоминском направлении; 4 декабря врага выбили оттуда после артподготовки и ударов гвардейских миномётов.","Сам город был ближним тылом 5-й и 33-й армий."],
+ forces:"Советские: 32-я дивизия полковника Полосухина, 5-я армия (штаб в Кубинке), 33-я армия. Немецкие: части, прорвавшиеся 1 декабря через Нару.",src:"odin.ru; tursam.ru; visitodintsovo.ru; nfreg.ru"},
+{n:"Можайск",lat:55.51,lon:36.03,img:"img/mozhaysk.jpg",
+ battle:["12–18 октября 1941 года шли упорные бои; к 18:00 18 октября город захвачен.","Можайская линия обороны стала рубежом, на который отходили части Западного фронта."],
+ forces:"Советские: части Западного фронта.",src:"may9.ru; monp.ru; mos.ru"},
+{n:"Наро-Фоминск",lat:55.39,lon:36.73,img:"img/naro.jpg",
+ battle:["Бои начались 21 октября; Наро-Фоминская операция — 1–5 декабря 1941 года.","Оборону держала 1-я гвардейская Московская мотострелковая дивизия.","Бои продолжались 66 дней.","26 декабря город освободили войска 33-й армии генерала М. Г. Ефремова."],
+ forces:"Советские: 1-я гв. мсд, 33-я армия, части московского народного ополчения.",src:"museum-nf.mo.muzkult.ru; nfreg.ru; cmbnf.ru"},
+{n:"Серпухов",lat:54.92,lon:37.41,img:"img/serpukhov.webp",
+ battle:["Октябрь – декабрь 1941 года: город в центре ожесточённых боёв; оборонялась 49-я армия."],
+ forces:"Советские: 49-я армия.",src:"serptur.ru; monp.ru"},
+{n:"Тула",lat:54.19,lon:37.62,img:"img/tula.jpg",
+ battle:["Тульская оборонительная операция: 24 октября – 5 декабря 1941 года.","23 октября городской комитет обороны постановил строить укрепления и мобилизовать жителей; создан Тульский рабочий полк.","Тулу удерживали части 50-й армии и народное ополчение.","К 5 декабря фронт врага растянулся на 350 км; наступление с юга остановлено.","Орден Ленина — 3 декабря 1966; звание «город-герой» — 7 декабря 1976."],
+ forces:"Советские: 50-я армия, рабочие отряды, ополчение. Немецкие: 2-я танковая армия Гудериана.",src:"tulsu.ru; venevlib.ru; history.ru"},
+{n:"Кашира",lat:54.83,lon:38.15,img:"img/kashira.webp",
+ battle:["2-я танковая армия Гудериана, скованная под Тулой, смогла начать наступление лишь 18 ноября.","27 ноября 1-й гвардейский кавалерийский корпус генерал-майора П. А. Белова, 112-я танковая дивизия, 9-я танковая бригада и 173-я стрелковая дивизия начали контрудар и отбросили 2-ю танковую армию на 10–15 км в сторону Венёва.","Каширский район полностью очищен 4 декабря."],
+ forces:"Советские: 1-й гв. кк Белова, 112-я тд, 9-я тбр, 173-я сд. Немецкие: 2-я танковая армия.",src:"monp.ru; tula.aif.ru"}];
+const EVENTS=[
+{n:"Дубосеково",lat:56.0,lon:36.1,img:"img/dubosekovo.jpg",battle:["16 ноября 1941 года, в 7 км от Волоколамска, бой 4-й роты 1075-го стрелкового полка 316-й дивизии.","Число участников и подбитых танков в источниках различается. Положение точки на карте ориентировочное."],forces:"",src:"volok-go.ru; historynetwork.ru"},
+{n:"Петрищево",lat:55.67,lon:36.2,img:"img/petrishchevo.jpg",battle:["В ночь на 27 ноября 1941 года Зоя Космодемьянская участвовала в поджоге домов в деревне Петрищево; 29 ноября казнена. Положение точки ориентировочное."],forces:"",src:"history.ru; mos.ru"}];
+const HEROES=[
+{t:"Иван Васильевич Панфилов",s:"Генерал-майор, командир 316-й стрелковой дивизии",img:"img/panfilov.webp",tags:["Волоколамское направление","Дубосеково","8-я гвардейская дивизия"],
+ feat:"Командовал 316-й стрелковой дивизией, сформированной в Казахстане и Киргизии, которая осенью 1941 года обороняла Волоколамское направление. 16 ноября у разъезда Дубосеково бойцы его дивизии за четыре часа боя уничтожили большую группу вражеских танков и остановили в тот день продвижение немцев к Москве по этому направлению. Сам Панфилов погиб 18 ноября у деревни Гусенёво от осколка немецкой мины. О числе участников боя у Дубосеково и подбитых танках в источниках есть расхождения.",
+ sig:"Панфиловцы задержали танковые части противника и дали возможность другим частям 16-й армии занять оборонительные позиции и не допустить прорыва к Волоколамскому шоссе. 17 ноября 1941 года дивизия награждена орденом Красного Знамени, а 18 ноября преобразована в 8-ю гвардейскую стрелковую дивизию и получила имя погибшего командира.",
+ src:"rgakfd.ru; journals.tsu.ru; e-cis.info; gov.kz; 1kommunist.ru; mos.ru/mosarchiv"},
+{t:"Лев Михайлович Доватор",s:"Гвардии генерал-майор, 2-й гвардейский кавалерийский корпус",img:"img/dovator.jpg",tags:["Рейды по тылам","Волоколамское направление","Палашкино"],
+ feat:"С ноября 1941 года командовал 3-м кавалерийским корпусом 16-й армии Западного фронта, 26 ноября преобразованным во 2-й гвардейский. Корпус прославился дерзкими рейдами по тылам противника на Волоколамском направлении. 13 декабря он ушёл во второй рейд. 19 декабря 1941 года при подготовке атаки на укреплённый рубеж у деревни Палашкино в Рузском районе Доватор лично выдвинулся на передовую для разведки позиций и был смертельно ранен пулемётной очередью.",
+ sig:"В ноябре 1941 года корпус Доватора сорвал наступление крупной группировки противника от Солнечногорска на Москву, а в декабре его рейды по немецким тылам шли в ходе контрнаступления под Москвой.",
+ src:"victorymuseum.ru; tatarica.org; urfu.ru; vet.lenobl.ru; historynetwork.ru"},
+{t:"Павел Алексеевич Белов",s:"Генерал-майор, 1-й гвардейский кавалерийский корпус",img:"img/belov.jpg",tags:["Кашира","Южный фланг","Гвардейский корпус"],
+ feat:"27 ноября 1941 года его 1-й гвардейский кавалерийский корпус вместе с 173-й стрелковой дивизией, 112-й танковой дивизией и 9-й танковой бригадой нанёс контрудар по 2-й танковой армии Гудериана и отбросил её на 10–15 километров в сторону Венёва. Каширский район очищен от врага 4 декабря.",
+ sig:"За отличия в оборонительных сражениях в битве под Москвой в ноябре 1941 года корпус получил звание гвардейского. Его соединения участвовали в ликвидации прорыва танков Гудериана в районе Каширы, что остановило наступление 2-й танковой армии на южном фланге.",
+ src:"pamyat-naroda.ru; monp.ru; booksite.ru; allbusiness.ru"},
+{t:"Михаил Ефимович Катуков",s:"Генерал-майор танковых войск, 1-я гвардейская танковая бригада",img:"img/katukov.webp",tags:["Мценск","Танковые засады","Гвардейское знамя"],
+ feat:"Командир 4-й танковой бригады. С 4 по 11 октября 1941 года у Мценска бригада вела бои с превосходящими силами 2-й танковой группы Гудериана, нанесла противнику тяжёлые потери и прикрыла сосредоточение наших войск. Катуков отказался от кровопролитных лобовых контратак и перешёл к тактике танковых засад. 16 октября бригаду перебросили на Волоколамское направление, в район станции Чисмена.",
+ sig:"Бригада закрыла дорогу танковым колоннам Гудериана, шедшим на Тулу. 11 ноября 1941 года она первой в танковых войсках Красной Армии получила гвардейское знамя и стала именоваться 1-й гвардейской танковой бригадой — первым гвардейским танковым соединением. Тактику Катукова отметил и сам Гудериан.",
+ src:"militera.lib.ru; ta-1g.narod.ru; bigenc.ru; mag.shkolamoskva.ru; rus-lad.ru"},
+{t:"Михаил Григорьевич Ефремов",s:"Генерал-лейтенант, командующий 33-й армией",img:"img/efremov.jpg",tags:["Наро-Фоминск","Река Нара","Освобождение города"],
+ feat:"Наро-Фоминская оборонительная операция 1–5 декабря 1941 года была разработана штабом 33-й армии и руководилась лично Ефремовым. 3–5 декабря танковая группа армии разгромила немецкую наступательную группировку и восстановила положение на реке Нара. Во взаимодействии с 5-й армией войска разгромили также группировку, прорвавшуюся севернее и южнее Наро-Фоминска в направлении Апрелевки. 26 декабря 33-я армия освободила город.",
+ sig:"Армия остановила прорыв врага на ближних подступах к Москве и после 66 дней боёв освободила Наро-Фоминск. Позже Ефремову посмертно присвоено звание Героя России.",
+ src:"nfreg.ru; pamyat-naroda.ru; ru.wikipedia.org"},
+{t:"Дмитрий Фёдорович Лавриненко",s:"Танкист, Герой Советского Союза",img:"img/lavrinenko.png",tags:["Танковый ас","Мценск","Волоколамск","52 танка"],
+ feat:"Танкист-ас, участник обороны Москвы. В боях 6–11 октября под Мценском его четвёрка Т-34 контратаками из засад с применением ложных орудий из брёвен затормозила 4-ю танковую дивизию противника: группа подбила 15 машин, четыре из них на счету экипажа Лавриненко. В боях под Москвой он уничтожил 52 немецких танка. Погиб в декабре 1941 года на подступах к Волоколамску: в бою за село Покровское уничтожил 52-й танк, а затем был убит осколком миномётного снаряда. Дата гибели в источниках указана как 17 или 18 декабря.",
+ sig:"Лавриненко считают одним из лучших танкистов Красной Армии. Его бои у Мценска показывают, как засады Т-34 задерживали превосходящие танковые силы противника на подступах к Москве.",
+ src:"pamyat-naroda.ru; ru.wikipedia.org; do.krd.ru; xn----7sbfxda1bemgjms0a5lh.xn--p1ai"},
+{t:"Зоя Космодемьянская",s:"Юная разведчица-диверсант, Герой Советского Союза",img:"img/zoya.jpeg",tags:["Петрищево","Диверсионная группа","Первая женщина — Герой СССР"],
+ feat:"Добровольно ушла на фронт и служила в диверсионной части № 9903. Во исполнение приказа Ставки № 428 от 17 ноября 1941 года о сожжении населённых пунктов в тылу врага в ночь на 27 ноября в составе группы подожгла дома в деревне Петрищево Рузского района, где стояли немецкие части. Зою схватили, и 29 ноября 1941 года она была казнена.",
+ sig:"16 февраля 1942 года ей посмертно присвоено звание Героя Советского Союза — первой из женщин в годы Великой Отечественной войны. Её подвиг стал символом мужества молодёжи на фронте, а 29 ноября в Московской области отмечают День юного героя.",
+ src:"mos.ru; tatarica.org; history.ru; newsmosreg.ru; rambler.ru"}];
+const TECH=[
+{t:"Танки Т-34 и КВ",img:"img/tank.jpg",tags:["Мценск","Танковые засады","Контрнаступление"],
+ what:"Средние танки Т-34 и тяжёлые КВ составляли основу советских танковых подразделений под Москвой.",
+ sig:"Под Мценском 4–11 октября бригада Катукова действовала из засад вместо лобовых контратак. Эти бои на неделю задержали продвижение немецких войск на участке, и немцы впервые ощутили превосходство Т-34 над своими Pz.III и Pz.IV. Гудериан признал тактико-технические преимущества Т-34. В контрнаступлении Т-34 и КВ оставались основой танковых частей; в боях участвовали и британские танки «Валентайн» (146-я танковая бригада) и «Матильда» (138-й отдельный танковый батальон), поставленные по ленд-лизу.",
+ facts:["Четвёрка Т-34 Лавриненко 6–11 октября у села Первый Воин затормозила 4-ю танковую дивизию противника; группа подбила 15 машин.","По данным музея, за восемь дней боёв катуковцы уничтожили 133 танка противника (цифра приводится по музейным материалам и требует проверки).","К 5 декабря у советских войск было 774 танка, из них 222 тяжёлых и средних; у группы армий «Центр» — 1170."],
+ src:"ta-1g.narod.ru; fishki.net; monetnik.ru; rus-lad.ru; kskdivniy.ru; guraran.ru"},
+{t:"«Катюша» — реактивная артиллерия БМ-13",img:"img/katyusha.jpg",tags:["БМ-13","Залп","Оперативная новинка"],
+ what:"Реактивная пусковая установка БМ-13. Для Москвы её доработали и запустили в серийное производство на заводе «Компрессор».",
+ sig:"Под Мценском 4-я танковая бригада Катукова при поддержке гвардейских миномётов капитана Чумака фактически выводила из строя маршевые колонны немецкой танковой дивизии. В битве за Москву «Катюши» работали уже полками: залп дивизиона из 192 снарядов приравнивался к удару 12 тяжёлых гаубичных полков. К началу контрнаступления у фронтов было 415 реактивных установок, а новое оружие застало немцев врасплох. В боях участвовали и установки БМ-8-24 на шасси лёгких танков Т-40 и Т-60.",
+ facts:["Впервые «Катюша» применена в июле 1941 года под Оршей.","К контрнаступлению у фронтов было более 400 реактивных установок."],
+ src:"rosguard.gov.ru; schu463.mskobr.ru; guraran.ru"},
+{t:"Противотанковая и дивизионная артиллерия",img:"img/artillery.webp",tags:["ЗИС-2","ЗИС-3","Огневой вал"],
+ what:"В контрнаступлении применялись стандартные дивизионные и противотанковые орудия: 57-мм пушка ЗИС-2 на шасси тягача «Комсомолец» и 76-мм ЗИС-3 Грабина — будущая самая массовая пушка войны.",
+ sig:"К началу контрнаступления в войсках было 7652 орудия и миномёта. Тяжёлые орудия калибра от 152 мм изымали из дивизий и сводили под единое командование для организации огневого вала; этот принцип потом довели до Берлина. Миномёты поддержки позволяли массированно уничтожать противника на дальних подступах, как в Наро-Фоминской операции.",
+ facts:["У группы армий «Центр» было около 13 500 орудий и минометов, в том числе тяжёлые 150- и 210-мм пушки и штурмовые орудия StuG III."],
+ src:"guraran.ru"},
+{t:"Противотанковые «ежи» и заграждения",img:"img/ezhi.jpg",tags:["46 000 ежей","Баррикады","Оборона города"],
+ what:"Сваренные из рельсов противотанковые ежи, надолбы и баррикады на улицах и площадях Москвы.",
+ sig:"Всего в городе установили 46 000 противотанковых ежей. Вместе с рвами протяжённостью 676 км они превращали подступы и улицы Москвы в рубеж обороны.",
+ facts:["676 км противотанковых рвов проложили москвичи."],
+ src:"mosenergo-museum.ru; schu463.mskobr.ru; mos.ru"},
+{t:"ПВО Москвы и зенитные орудия",img:"img/zenit.jpg",tags:["Зенитки","Радары","Истребители"],
+ what:"Зенитные орудия, в том числе на крышах зданий (фото расчёта на крыше гостиницы «Москва» из архива РИА Новости), истребители и новые средства обнаружения — радары.",
+ sig:"Успешные действия ПВО не позволили немцам причинить Москве большие разрушения, подобные лондонским. Радары давали возможность заблаговременно выявлять приближение вражеской авиации, а истребители Як-1, ЛаГГ-3 и МиГ-3 прикрывали город и войска.",
+ facts:["Фото расчёта зенитки на крыше гостиницы «Москва»: архив РИА Новости."],
+ src:"schu463.mskobr.ru; guraran.ru; commons.wikimedia.org"},
+{t:"Авиация: Ил-2, Пе-2, истребители",img:"img/aviation.webp",tags:["Ил-2","Пе-2","ВВС Западного фронта"],
+ what:"В составе авиации действовали истребители Як-1, ЛаГГ-3, МиГ-3, штурмовики Ил-2 и бомбардировщики Пе-2.",
+ sig:"На 6 декабря в ВВС Западного фронта было 26 авиационных полков: 7 истребительных, 4 штурмовых и 15 бомбардировочных. Авиация должна была прикрывать войска и Москву от налётов, поддерживать наземные войска бомбовыми и штурмовыми ударами, срывать подход вражеских резервов и вести разведку. Основные силы использовали против группировки севернее Москвы. У группы армий «Центр» было 615 самолётов, у советской стороны — около 1000.",
+ facts:["Объектами ударов были опорные пункты, пехота, бронетанковые и автотранспортные колонны противника."],
+ src:"guraran.ru"},
+{t:"Лыжные батальоны и кавалерия",img:"img/ski.jpg",tags:["Зимняя мобильность","Рейды","Наро-Фоминск"],
+ what:"Лыжные батальоны и кавалерийские корпуса (в том числе корпуса Доватора и Белова). Кадр из документального фильма «Разгром немецких войск под Москвой» (1942): бойцы в маскировочных халатах с лыжами.",
+ sig:"Кавалерийские части обеспечивали разведку, преследование и удары по тылам, а лыжные батальоны повышали мобильность войск в зимних условиях и позволяли действовать в лесисто-болотистой местности. В наступлении на Наро-Фоминск 1-ю гвардейскую мотострелковую дивизию усилили отдельными лыжными батальонами.",
+ facts:["Для Западного фронта в конце ноября были переданы две кавалерийские дивизии, шесть танковых бригад и другие части."],
+ src:"guraran.ru; pamyat-naroda.ru"}];
+const SIG=[
+"К октябрю 1941 года численность сухопутных сил вермахта на восточном фронте достигала 4 млн 300 тыс. человек против 3 млн 245 тыс. в действующей Красной Армии.",
+"Сопротивление окружённых под Вязьмой до 13 октября задержало до 28 немецких дивизий и позволило восстановить оборону на Можайской линии.",
+"Людские потери вермахта в ходе операции «Тайфун» до 10 ноября составили 316 596 человек.",
+"Тула сковала 2-ю танковую армию Гудериана и остановила наступление с юга.",
+"Научный директор РВИО М. Мягков называет победу под Москвой первой крупной победой Красной Армии, изменившей ход мировой истории."];
+const KIDS=["Женщины, подростки и пенсионеры заменили в промышленности ушедших на фронт мужчин; в школьных мастерских 17 тысяч ребят делали снаряжение.","Почти полмиллиона человек, в их числе подростки, рыли укрепления; общая длина противотанковых рвов — 676 км.","Дети собирали тёплые посылки, шили маскировочные сети, ухаживали за ранеными, дежурили на крышах.","Подвиг Зои Космодемьянской — 27–29 ноября 1941 года; в Московской области 29 ноября отмечают День юного героя."];
+const QUIZ=[
+{q:"Сколько километров противотанковых рвов проложили на подступах к Москве?",o:["120 км","350 км","676 км"],a:2},
+{q:"Когда Туле присвоено звание «город-герой»?",o:["9 мая 1945 года","7 декабря 1976 года","5 декабря 1941 года"],a:1},
+{q:"Какая бригада первой в танковых войсках получила гвардейское знамя?",o:["Бригада М. Е. Катукова (4-я танковая)","9-я танковая бригада","Бригада Д. Ф. Лавриненко"],a:0},
+{q:"Какую тактику применил Катуков под Мценском вместо лобовых контратак?",o:["Танковые засады","Массовый танковый таран","Ночные рейды кавалерии"],a:0},
+{q:"Когда вермахт захватил Клин?",o:["16 октября","23 ноября","5 декабря"],a:1},
+{q:"Какая армия полностью освободила Наро-Фоминск 26 декабря 1941 года?",o:["33-я армия","49-я армия","50-я армия"],a:0},
+{q:"Какая дивизия 18 ноября 1941 года стала 8-й гвардейской?",o:["1-я мотострелковая","316-я стрелковая (Панфилова)","173-я стрелковая"],a:1},
+{q:"Кто первой из женщин в годы войны посмертно получил звание Героя Советского Союза (16 февраля 1942)?",o:["Вера Волошина","Зоя Космодемьянская","Лара Михеенко"],a:1},
+{q:"Сколько противотанковых ежей установили в Москве?",o:["4 600","46 000","460 000"],a:1}];
+const SRC=["history.ru — материалы по битве за Москву","mos.ru/city/projects/bitva — проект «Битва за Москву»","mos.ru — «Надёжный тыл: как москвичи обороняли город»","guraran.ru (РАРАН) — «5 декабря — День начала контрнаступления»: силы сторон, техника (таблица в разделе «Техника»)","rudn.ru — «Провал операции „Тайфун“» (численность сухопутных сил, раздел «Значение»)","BBC Русская служба — потери вермахта в операции «Тайфун»","rvio.ru — оценка победы под Москвой, М. Мягков","rgsai.ru — оборонительные работы под Москвой","odin.ru, tursam.ru, visitodintsovo.ru — Одинцовская земля","tulsu.ru — материалы по обороне Тулы","victorymuseum.ru — Л. М. Доватор","pamyat-naroda.ru — Белов, Ефремов, Лавриненко","monp.ru — Кашира, Серпухов, Можайск, Наро-Фоминск","nfreg.ru — Наро-Фоминск, 33-я армия","rosguard.gov.ru — войска НКВД в битве под Москвой (Мценск, гвардейские миномёты)","mosenergo-museum.ru — Москва энергетическая (противотанковые ежи)","Администрации Истры и Волоколамска; музей Наро-Фоминска","Фото: Викисклад, архив РИА Новости, Росархив"];
+const GAL=[["Оборона Москвы: расчёт зенитки","img/p1.jpg"],["Ежи на улице, октябрь 1941","img/p2.jpg"],["Лыжники, 1941–42","img/p3.jpg"],["Контрнаступление под Москвой","img/p4.webp"]];
+const STAGES=[
+{d:"30 сентября 1941",t:"Начало битвы за Москву. Рубежи обороны на подступах к столице."},
+{d:"18 октября 1941",t:"К 18:00 захвачен Можайск после боёв 12–18 октября."},
+{d:"24 октября – 5 декабря",t:"Тульская оборонительная операция. Тула держится, враг растягивает фронт на юге."},
+{d:"23 ноября 1941",t:"Клин захвачен 3-й танковой группой вермахта, на следующий день — Солнечногорск."},
+{d:"27 ноября 1941",t:"Контрудар 1-го гвардейского кавалерийского корпуса Белова под Каширой."},
+{d:"5 декабря 1941",t:"Начало контрнаступления под Москвой."},
+{d:"11 декабря 1941",t:"К исходу дня полностью очищена от врага Истра."},
+{d:"26 декабря 1941",t:"33-я армия полностью освободила Наро-Фоминск."}];
+const LAST=STAGES.length-1;
+const STATUS={"Можайск":[[1,"lost"]],"Клин":[[3,"lost"]],"Кашира":[[4,"fight"]],"Истра":[[6,"free"]],"Наро-Фоминск":[[7,"free"]],"Тула":[[2,"hold"]]};
+const COLORS={lost:"#9b1c1c",free:"#3f5a2c",hold:"#a9832a",fight:"#3f5a2c",none:"#6b5f43"};
+const TXT={none:"",lost:" · захвачен врагом",free:" · освобождён",hold:" · город держится",fight:" · контрудар"};
+const stOf=(n,s)=>{let r="none";(STATUS[n]||[]).forEach(([a,b])=>{if(s>=a)r=b});return r};
+const MSK=[55.75,37.62];
+const MAP={
+ rivers:[["Ока",[[54.51,36.26],[54.51,37.07],[54.72,37.18],[54.92,37.41],[54.83,38.15],[55.08,38.78]]],["Москва-река",[[55.51,36.03],[55.62,36.45],[55.73,36.86],[55.75,37.62]]],["Нара",[[55.39,36.73],[55.2,37.0],[54.92,37.41]]]],
+ canal:[[56.35,37.52],[56.05,37.5],[55.82,37.47]],
+ roads:[[MSK,[55.91,36.86],[56.03,35.96]],[MSK,[56.18,36.98],[56.33,36.73]],[MSK,[55.73,36.86],[55.51,36.03]],[MSK,[55.39,36.73]],[MSK,[54.92,37.41],[54.19,37.62]]],
+ line1:[[56.03,35.96],[55.51,36.03],[55.01,36.46]],
+ line2:[[56.33,36.73],[55.91,36.86],[55.73,36.86],[55.39,36.73],[54.92,37.41]],
+ enemy:[[3,[[56.6,36.3],[56.35,36.7]]],[3,[[56.03,35.96],[55.93,36.7]]],[1,[[55.51,36.03],[55.4,36.6]]],[2,[[54.0,37.0],[54.15,37.5]]],[2,[[54.35,38.27],[54.8,38.12]]]],
+ counter:[[5,[[56.2,37.3],[56.33,36.78]]],[5,[[55.9,37.35],[55.91,36.92]]],[5,[[55.6,37.05],[55.4,36.78]]],[4,[[54.8,38.12],[54.38,38.25]]]],
+ reach:[[56.42,37.60],[56.30,37.48],[56.15,37.30],[55.98,37.15]],
+ small:[["Солнечногорск",56.18,36.98],["Звенигород",55.73,36.86],["Венёв",54.35,38.27],["Малоярославец",55.01,36.46],["Калуга",54.51,36.26],["Коломна",55.08,38.78]]};
+
+const $=s=>document.querySelector(s);
+const ph=s=>'<div class="ph"><span>'+s+'</span><img src="'+s+'" alt="" onerror="this.remove()"></div>';
+const ul=a=>"<ul>"+a.map(x=>"<li>"+x+"</li>").join("")+"</ul>";
+const secs=[["home","Главная"],["time","Хронология"],["maps","Карта"],["cities","Города"],["heroes","Герои"],["tech","Техника"],["sig","Значение"],["kids","Дети"],["quiz","Викторина"],["arch","Архив"]];
+function show(id){if(!secs.some(s=>s[0]==id))id="home";document.querySelectorAll("section").forEach(e=>e.classList.toggle("on",e.id==id));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.id==id));scrollTo(0,0);try{history.replaceState(null,"","#"+id)}catch(e){}if(id=="home")countUp()}
+secs.forEach(([id,n])=>{const b=document.createElement("button");b.textContent=n;b.dataset.id=id;b.onclick=()=>show(id);$("#nav").append(b)});
+[["time","Хронология","◷"],["maps","Карта","⌖"],["cities","Города","⚔"],["heroes","Герои","★"],["tech","Техника","⚙"],["kids","Дети","✿"],["quiz","Викторина","?"]].forEach(([id,n,ic])=>{const c=document.createElement("div");c.className="card big";c.innerHTML='<div class="ic">'+ic+"</div><h3>"+n+"</h3><small>Открыть раздел →</small>";c.onclick=()=>show(id);$("#hg").append(c)});
+function countUp(){document.querySelectorAll(".stat b").forEach(b=>{const n=+b.dataset.n;let t=0;const f=()=>{t+=.04;const k=Math.min(1,t);b.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString("ru-RU");if(k<1)requestAnimationFrame(f)};f()})}
+function modal(h){$("#mc").innerHTML='<button class="x" onclick="cl()">Закрыть ✕</button>'+h;$("#m").classList.add("on")}
+function cl(){$("#m").classList.remove("on")}
+$("#m").onclick=e=>{if(e.target.id=="m")cl()};
+const tb=$("#top");addEventListener("scroll",()=>tb.style.display=scrollY>500?"block":"none");tb.onclick=()=>scrollTo(0,0);
+TL.forEach(e=>{const d=document.createElement("div");d.className="ev";d.innerHTML="<b>"+e.d+"</b>"+e.t;d.onclick=()=>{document.querySelectorAll(".ev").forEach(x=>x.classList.remove("on"));d.classList.add("on");
+ $("#tlbox").innerHTML="<h3>"+e.d+" — "+e.t+"</h3><p>"+e.x+"</p>"+(e.s!==undefined?'<button class="btn" id="tomap">Показать на карте →</button>':"");
+ if(e.s!==undefined)$("#tomap").onclick=()=>{show("maps");setStage(e.s)}};$("#tl").append(d)});
+const cityHtml=c=>ph(c.img)+"<h3>"+c.n+"</h3><b>Ход сражений</b>"+ul(c.battle)+(c.forces?"<b>Силы сторон</b><p>"+c.forces+"</p>":"");
+
+const K=3,LON0=35.0,LAT0=56.6,CX=Math.cos(55.2*Math.PI/180);
+const XY=([la,lo])=>[(lo-LON0)*111*CX*K,(LAT0-la)*111*K];
+const NS="http://www.w3.org/2000/svg",svg=$("#svg");
+const E=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).append(e);return e};
+const pts=a=>a.map(p=>XY(p).join(",")).join(" ");
+let stage=0,sel=null,moved=false;const mw=$("#mw"),tip=$("#tip");
+E("defs",{}).innerHTML='<marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#9b1c1c"/></marker><marker id="ag" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#3f5a2c"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#d7c9a0"/></pattern><radialGradient id="vg" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-opacity="0"/><stop offset="100%" stop-color="#7a5f28" stop-opacity=".35"/></radialGradient>';
+E("rect",{width:760,height:900,fill:"url(#hatch)"});
+const L={};const grp=n=>L[n]=E("g",{});
+const gGrid=grp("grid"),gWater=grp("water"),gLine=grp("line"),gEn=grp("enemy"),gCo=grp("counter"),gCity=grp("city"),gEv=grp("ev");
+for(let lo=36;lo<=38;lo++){const x=XY([LAT0,lo])[0];E("line",{x1:x,y1:0,x2:x,y2:900,stroke:"#b5a77f","stroke-dasharray":"2,5"},gGrid);E("text",{x:x+4,y:892,"font-size":11,fill:"#6b5f43"},gGrid).textContent=lo+"° в.д."}
+for(let la=54;la<=56;la++){const y=XY([la,LON0])[1];E("line",{x1:0,y1:y,x2:760,y2:y,stroke:"#b5a77f","stroke-dasharray":"2,5"},gGrid);E("text",{x:6,y:y-4,"font-size":11,fill:"#6b5f43"},gGrid).textContent=la+"° с.ш."}
+MAP.rivers.forEach(([n,a])=>{E("polyline",{points:pts(a),fill:"none",stroke:"#5f7a85","stroke-width":3.5,"stroke-linecap":"round","stroke-linejoin":"round"},gWater);const p=XY(a[Math.floor(a.length/2)]);E("text",{x:p[0]+6,y:p[1]-6,"font-size":11,"font-style":"italic",fill:"#3f5a66"},gWater).textContent=n});
+E("polyline",{points:pts(MAP.canal),fill:"none",stroke:"#5f7a85","stroke-width":2,"stroke-dasharray":"1,3"},gWater);
+MAP.roads.forEach(a=>{E("polyline",{points:pts(a),fill:"none",stroke:"#8a7650","stroke-width":4,opacity:.45},gWater);E("polyline",{points:pts(a),fill:"none",stroke:"#f0e7ca","stroke-width":1.3,"stroke-dasharray":"6,4"},gWater)});
+E("polyline",{points:pts(MAP.line1),fill:"none",stroke:"#1c1a16","stroke-width":3.2,"stroke-dasharray":"10,5"},gLine);
+E("polyline",{points:pts(MAP.line2),fill:"none",stroke:"#1c1a16","stroke-width":3.2,"stroke-dasharray":"2,5","stroke-linecap":"round"},gLine);
+const tc=XY([54.19,37.62]);const ring=E("circle",{cx:tc[0],cy:tc[1],r:36,fill:"rgba(169,131,42,.12)",stroke:"#a9832a","stroke-width":3,"stroke-dasharray":"9,5",class:"fade"},gLine);
+const reach=E("polyline",{points:pts(MAP.reach),fill:"none",stroke:"#9b1c1c","stroke-width":2.5,"stroke-dasharray":"3,4",class:"fade"},gEn);
+const enA=MAP.enemy.map(([s,a])=>[s,E("polyline",{points:pts(a),fill:"none",stroke:"#9b1c1c","stroke-width":5,"marker-end":"url(#ar)",class:"flow fade"},gEn)]);
+const coA=MAP.counter.map(([s,a])=>[s,E("polyline",{points:pts(a),fill:"none",stroke:"#3f5a2c","stroke-width":5,"marker-end":"url(#ag)",class:"flow fade"},gCo)]);
+MAP.small.forEach(([n,la,lo])=>{const p=XY([la,lo]);const g=E("g",{class:"sm"},gCity);E("circle",{cx:p[0],cy:p[1],r:3,fill:"#4a4233"},g);E("text",{x:p[0]+7,y:p[1]+4},g).textContent=n});
+const m=XY(MSK);E("rect",{x:m[0]-38,y:m[1]-13,width:76,height:26,fill:"#1c1a16"},gCity);E("text",{x:m[0],y:m[1]+5,"text-anchor":"middle","font-size":14,"font-weight":"bold",fill:"#ebe2c6","font-family":"Old Standard TT,serif"},gCity).textContent="МОСКВА";
+const sb=E("g",{});E("path",{d:"M30,860 H180 M30,854 V866 M180,854 V866",stroke:"#1c1a16","stroke-width":2.5,fill:"none"},sb);E("text",{x:30,y:846,"font-size":12},sb).textContent="50 км";
+const nr=E("g",{transform:"translate(715,50)"});E("path",{d:"M0,-28 L8,10 L0,4 L-8,10z",fill:"#1c1a16"},nr);E("text",{y:28,"text-anchor":"middle","font-size":14,"font-weight":"bold"},nr).textContent="С";
+function openPt(c,g,p){if(sel)sel.classList.remove("on");g.classList.add("on");sel=g;$("#mapbox").innerHTML=cityHtml(c);flyTo(p[0],p[1])}
+const marks=[],byName={};
+CITIES.forEach(c=>{const p=XY([c.lat,c.lon]);const g=E("g",{class:"pt"},gCity);E("circle",{class:"halo",cx:p[0],cy:p[1],r:11},g);const dot=E("circle",{class:"dot",cx:p[0],cy:p[1],r:9,fill:COLORS.none},g);E("text",{x:p[0]+14,y:p[1]+4},g).textContent=c.n;
+ g.onmouseenter=()=>{tip.style.display="block";tip.textContent=c.n+TXT[stOf(c.n,stage)]};g.onmousemove=e=>{const r=mw.getBoundingClientRect();tip.style.left=(e.clientX-r.left+14)+"px";tip.style.top=(e.clientY-r.top+14)+"px"};g.onmouseleave=()=>tip.style.display="none";
+ g.onclick=()=>{if(!moved)openPt(c,g,p)};marks.push([c,dot]);byName[c.n.toLowerCase()]=()=>openPt(c,g,p);const o=document.createElement("option");o.value=c.n;$("#dl").append(o)});
+EVENTS.forEach(c=>{const p=XY([c.lat,c.lon]);const g=E("g",{class:"pt evn"},gEv);E("circle",{class:"halo",cx:p[0],cy:p[1],r:11},g);E("path",{d:"M"+p[0]+","+(p[1]-10)+" l3,7 7,0 -5.5,4.5 2,7 -6.5,-4 -6.5,4 2,-7 -5.5,-4.5 7,0z",fill:"#1c1a16",stroke:"#f0e7ca","stroke-width":1.5},g);E("text",{x:p[0]+13,y:p[1]+4},g).textContent=c.n;
+ g.onclick=()=>{if(!moved)openPt(c,g,p)};byName[c.n.toLowerCase()]=()=>openPt(c,g,p);const o=document.createElement("option");o.value=c.n;$("#dl").append(o)});
+$("#q").onchange=e=>{const f=byName[e.target.value.trim().toLowerCase()];if(f)f()};
+function setStage(s){stage=+s;$("#sl0").value=stage;const S=STAGES[stage];$("#sd").textContent=S.d;$("#st").textContent=S.t;
+ enA.forEach(([a,e])=>e.style.opacity=stage>=a?(stage>=5?.35:1):0);coA.forEach(([a,e])=>e.style.opacity=stage>=a?1:0);
+ reach.style.opacity=stage>=3?1:0;ring.style.opacity=stage>=2?1:.25;marks.forEach(([c,d])=>d.setAttribute("fill",COLORS[stOf(c.n,stage)]))}
+let timer=null;const stopPlay=()=>{clearInterval(timer);timer=null;$("#play").textContent="▶ Автопоказ"};
+$("#sl0").oninput=e=>{stopPlay();setStage(e.target.value)};setStage(0);
+$("#play").onclick=()=>{if(timer){stopPlay();return}if(stage>=LAST)setStage(0);$("#play").textContent="❚❚ Пауза";timer=setInterval(()=>{if(stage>=LAST){stopPlay();return}setStage(stage+1)},2600)};
+[["mc_c",gCity],["mc_e",gEv],["mc_l",gLine],["mc_w",gWater]].forEach(([id,g])=>$("#"+id).onchange=e=>g.style.display=e.target.checked?"":"none");
+$("#mc_a").onchange=e=>{const v=e.target.checked?"":"none";gEn.style.display=v;gCo.style.display=v};
+let vb={x:0,y:0,w:760,h:900};
+const clampVB=()=>{vb.w=Math.max(180,Math.min(760,vb.w));vb.h=vb.w*900/760;vb.x=Math.max(0,Math.min(760-vb.w,vb.x));vb.y=Math.max(0,Math.min(900-vb.h,vb.y))};
+const apply=()=>{clampVB();svg.setAttribute("viewBox",[vb.x,vb.y,vb.w,vb.h].join(" "));const v=$("#mv");v.style.left=vb.x/760*100+"%";v.style.top=vb.y/900*100+"%";v.style.width=vb.w/760*100+"%";v.style.height=vb.h/900*100+"%"};
+$("#mb").style.left=m[0]/760*100+"%";$("#mb").style.top=m[1]/900*100+"%";apply();
+function zoomAt(f,cx,cy){const nw=Math.max(180,Math.min(760,vb.w*f));const r=nw/vb.w;vb.x=cx-(cx-vb.x)*r;vb.y=cy-(cy-vb.y)*r;vb.w=nw;apply()}
+const ptr=e=>{const r=svg.getBoundingClientRect();return[vb.x+(e.clientX-r.left)/r.width*vb.w,vb.y+(e.clientY-r.top)/r.height*vb.h]};
+mw.addEventListener("wheel",e=>{e.preventDefault();const[x,y]=ptr(e);zoomAt(e.deltaY<0?.8:1.25,x,y)},{passive:false});
+let drag=null;
+mw.addEventListener("pointerdown",e=>{if(e.target.closest(".zoom"))return;drag={x:e.clientX,y:e.clientY,vx:vb.x,vy:vb.y};moved=false});
+addEventListener("pointermove",e=>{if(!drag)return;const r=svg.getBoundingClientRect(),dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>5){moved=true;mw.classList.add("drag")}vb.x=drag.vx-dx/r.width*vb.w;vb.y=drag.vy-dy/r.height*vb.h;apply()});
+addEventListener("pointerup",()=>{drag=null;mw.classList.remove("drag");setTimeout(()=>moved=false,0)});
+function flyTo(x,y){const tw=Math.min(vb.w,380),th=tw*900/760,sx=vb.x,sy=vb.y,sw=vb.w,ex=x-tw/2,ey=y-th/2;let t=0;const f=()=>{t+=.08;const k=t>=1?1:1-Math.pow(1-t,3);vb.x=sx+(ex-sx)*k;vb.y=sy+(ey-sy)*k;vb.w=sw+(tw-sw)*k;apply();if(t<1)requestAnimationFrame(f)};f()}
+$("#zi").onclick=()=>zoomAt(.7,vb.x+vb.w/2,vb.y+vb.h/2);$("#zo").onclick=()=>zoomAt(1.4,vb.x+vb.w/2,vb.y+vb.h/2);$("#zr").onclick=()=>{vb={x:0,y:0,w:760,h:900};apply()};
+E("rect",{width:760,height:900,fill:"url(#vg)","pointer-events":"none"});
+addEventListener("keydown",e=>{if(e.key=="Escape")cl();if(!$("#maps").classList.contains("on")||e.target.tagName=="INPUT")return;const s=vb.w*.1;
+ if(e.key=="+"||e.key=="=")$("#zi").click();else if(e.key=="-")$("#zo").click();else if(e.key=="ArrowLeft"){vb.x-=s;apply()}else if(e.key=="ArrowRight"){vb.x+=s;apply()}else if(e.key=="ArrowUp"){vb.y-=s;apply()}else if(e.key=="ArrowDown"){vb.y+=s;apply()}});
+
+CITIES.forEach(c=>{const k=document.createElement("div");k.className="card";k.innerHTML=ph(c.img)+"<h3>"+c.n+"</h3>";k.onclick=()=>modal(cityHtml(c));$("#cg").append(k)});
+const tags=a=>"<div class='hs'>"+a.map(x=>"<span>"+x+"</span>").join("")+"</div>";
+const heroHtml=h=>ph(h.img)+"<h3>"+h.t+"</h3><i>"+h.s+"</i>"+tags(h.tags)+
+ "<div class='hb'><h4>Подвиг</h4><p>"+h.feat+"</p></div><div class='hb g'><h4>Значение в битве за Москву</h4><p>"+h.sig+"</p></div>";
+const techHtml=h=>ph(h.img)+"<h3>"+h.t+"</h3>"+tags(h.tags)+
+ "<div class='hb'><h4>Что это</h4><p>"+h.what+"</p></div><div class='hb g'><h4>Значение в битве за Москву</h4><p>"+h.sig+"</p></div>"+(h.facts.length?"<b>Факты</b>"+ul(h.facts):"");
+const nav2=()=>'<div style="display:flex;justify-content:space-between;margin-top:12px"><button class="btn l" id="pv">← Назад</button><button class="btn l" id="nx">Вперёд →</button></div>';
+function listCards(arr,box,html){arr.forEach((h,i)=>{const k=document.createElement("div");k.className="card";k.innerHTML=ph(h.img)+"<h3>"+h.t+"</h3>"+(h.s?"<small>"+h.s+"</small>":"<small>"+h.tags.join(" · ")+"</small>");
+ const op=j=>{j=(j+arr.length)%arr.length;modal(html(arr[j])+nav2());$("#pv").onclick=()=>op(j-1);$("#nx").onclick=()=>op(j+1)};k.onclick=()=>op(i);$(box).append(k)})}
+listCards(HEROES,"#hgd",heroHtml);listCards(TECH,"#tg",techHtml);
+$("#sigbox").innerHTML="<p>Как рубежи сорвали «Тайфун»:</p>"+ul(SIG);
+$("#kidbox").innerHTML=ul(KIDS);
+let qi=0,score=0;
+function quiz(){const z=$("#qz");if(qi>=QUIZ.length){z.innerHTML='<h3>Результат</h3><p>Правильных ответов: <b>'+score+' из '+QUIZ.length+'</b></p><button class="btn" id="rs">Пройти ещё раз</button>';$("#rs").onclick=()=>{qi=0;score=0;quiz()};return}
+ const Q=QUIZ[qi];z.innerHTML='<div class="pr"><i style="width:'+qi/QUIZ.length*100+'%"></i></div><p class="q">'+(qi+1)+'. '+Q.q+'</p>'+Q.o.map((o,i)=>'<button class="o" data-i="'+i+'">'+o+'</button>').join("");
+ z.querySelectorAll(".o").forEach(b=>b.onclick=()=>{const i=+b.dataset.i;z.querySelectorAll(".o").forEach(x=>x.disabled=true);z.querySelectorAll(".o")[Q.a].classList.add("ok");if(i==Q.a)score++;else b.classList.add("no");setTimeout(()=>{qi++;quiz()},1300)})}
+quiz();
+GAL.forEach(([t,s])=>{const k=document.createElement("div");k.innerHTML=ph(s)+"<small>"+t+"</small>";$("#ag2").append(k)});
+SRC.forEach(s=>{const l=document.createElement("li");l.textContent=s;$("#sl").append(l)});
+</script>
+<script id="young-defenders">
+(function(){
+const YP=[
+{t:"Леонид Засыпкин",s:"14 лет, деревня Межутино, Можайский округ",img:"img/zasypkin.jpg",tags:["Пионер","Подпольный отряд","Межутино"],
+ feat:"После прихода немцев возглавил отряд из семи пионеров. Ребята крали у немцев инструменты, прокалывали шины и засыпали песок в бочки с горючим. Однажды они похитили у офицера карту с отметками гарнизонов и передали её партизанам. Немцы пригрозили расправой над жителями, если диверсант не сдастся, и Засыпкин сам пришёл в штаб. 2 ноября 1941 года его расстреляли.",
+ sig:"Его отряд мешал немецкому тылу на Можайском направлении и передавал партизанам сведения о гарнизонах. Это пример того, как подростки вели борьбу в тылу врага.",
+ src:"360.ru, «Как пионеры Подмосковья сражались с гитлеровцами»"},
+{t:"Анатолий Шумов",s:"17 лет, деревня Осташево, Волоколамский район",img:"img/shumov.webp",tags:["Партизан","Разведчик","Орден Ленина (посмертно)"],
+ feat:"Вместе с Владимиром Колядовым, Юрием Сухневым и Александрой Вороновой ушёл с партизанским отрядом. Подростки собирали данные о численности и движении немецких колонн и распространяли листовки. Шумов однажды забрал у немецкого офицера оружие и полевую сумку. Позже его схватили, пытали и расстреляли, но он никого не выдал. Посмертно награждён орденом Ленина.",
+ sig:"Сведения о немецких колоннах на Волоколамском направлении, где в ноябре шли бои за подступы к Москве, помогали партизанам и войскам.",
+ src:"360.ru, «Как пионеры Подмосковья сражались с гитлеровцами»"},
+{t:"Владимир Колядов",s:"15 лет, деревня Осташево, Волоколамский район",img:"img/kolyadov.webp",tags:["Партизан","Разведчик","Осташево"],
+ feat:"Участвовал в разведке вместе с Шумовым, Сухневым и Вороновой. Чтобы выявить огневые точки врага, пустил красную ракету и закричал «Ура!». Немцы открыли огонь и раскрыли свои позиции, а сам Колядов получил смертельное ранение.",
+ sig:"Подросток ценой жизни помог выявить позиции противника на Волоколамском направлении.",
+ src:"360.ru, «Как пионеры Подмосковья сражались с гитлеровцами»"},
+{t:"Лидия Матвеева",s:"16 лет, деревня Иваново, Рузский район",img:"img/matveeva.jpg",tags:["Предупредила танкистов","Рузский район"],
+ feat:"В конце ноября к деревне подошли два советских танка. Лида побежала им навстречу и предупредила, что рядом немцы, поэтому бойцы избежали засады. Девушку арестовали, избили и повесили у здания сельсовета.",
+ sig:"Её предупреждение сохранило экипажи двух танков в дни, когда шли ожесточённые бои на ближних подступах к столице.",
+ src:"360.ru, «Как пионеры Подмосковья сражались с гитлеровцами»"},
+{t:"Михаил Балакирев",s:"13 лет, город Клин",img:"img/balakirev.png",tags:["Диверсант","Клин","Декабрь 1941"],
+ feat:"После прихода немцев с товарищами выкрал патроны, гранаты и два ручных пулемёта. В ночь на 14 декабря его схватили, когда он подкладывал тротиловые патроны в пулемётную ленту на мотоцикле, и расстреляли. На следующий день Красная армия освободила Клин.",
+ sig:"Подросток вёл диверсии в оккупированном Клину и погиб накануне освобождения города.",
+ src:"360.ru, «Как пионеры Подмосковья сражались с гитлеровцами»"},
+{t:"Александр Чекалин",s:"16 лет, Лихвин, Тульская область",img:"img/chekalin.webp",tags:["Партизанский отряд «Передовой»","Герой Советского Союза","Тульская область"],
+ feat:"С июля 1941 года добровольцем вступил в истребительный отряд, затем в партизанский отряд «Передовой». Был разведчиком, поджигал склады, подрывал машины и устранял часовых. Заболел и по доносу был схвачен. 6 ноября 1941 года его повесили на городской площади Лихвина.",
+ sig:"Лихвин находится в Тульской области, зоне Тульской операции, которая сковала врага на южном подступе к Москве. Чекалин стал одним из самых известных юных героев.",
+ src:"deti-geroi.ru; xn--90akw.xn--p1ai; pervaia-shkola.ru"},
+{t:"Наташа Адлер",s:"Московская санитарка",img:"img/adler.jpg",tags:["Санитарка","Медаль «За отвагу»","Леоновское поле"],
+ feat:"На леоновском поле вынесла из боя 24 раненых бойца. Награждена медалью «За отвагу». Возраст в источнике не указан.",
+ sig:"Своими действиями спасла жизни бойцов, пока шла битва за Москву.",
+ src:"agoch.ru, «Герои трудового фронта на защите земли Подмосковной»"},
+{t:"Вера Волошина",s:"Студентка 3-го курса, разведчица Западного фронта",img:"img/voloshina.webp",tags:["Разведотдел штаба","Герой России (1994)"],
+ feat:"Сначала рыла окопы и противотанковые рвы на подступах к Москве. Затем добровольно ушла в Красную Армию, в разведотдел штаба Западного фронта. Приняла смерть 29 ноября 1941 года, не выдав своих. В 1994 году посмертно присвоено звание Героя России.",
+ sig:"Её судьба показывает путь молодёжи от строительства оборонительных рубежей до работы в разведке в самые тяжёлые дни битвы за Москву.",
+ src:"mytyshi.ru, «День памяти Веры Волошиной»"}];
+window.YP=YP;
+const sec=document.createElement("section");sec.id="young";
+sec.innerHTML='<h2>Юные защитники Москвы</h2><p class="hint">Нажмите на карточку: подвиг и значение в битве за Москву.</p><div class="yp-note">Свыше 20 000 пионеров награждены медалью «За оборону Москвы», а в партизанских отрядах Подмосковья сражалось около 15 тысяч человек. Возраст и обстоятельства указаны по источникам; написание фамилий в них иногда различается.</div><div class="grid" id="ypg"></div>';
+document.querySelector("main").append(sec);
+listCards(YP,"#ypg",heroHtml);
+const i=secs.findIndex(s=>s[0]=="kids");secs.splice(i+1,0,["young","Юные защитники"]);
+const nv=document.querySelector("nav"),bt=document.createElement("button");bt.textContent="Юные защитники";bt.dataset.id="young";bt.onclick=()=>show("young");
+nv.insertBefore(bt,nv.querySelector('[data-id="kids"]').nextSibling);
+const kb=document.querySelector("#kidbox");if(kb){const b=document.createElement("button");b.className="btn";b.textContent="Юные защитники Москвы →";b.onclick=()=>show("young");kb.append(b)}
+})();
+</script>
+<script>
+(function(){
+ const arch=document.querySelector("#arch");
+ const blocks=[
+  ["Источники по городам",CITIES.map(c=>[c.n,c.src])],
+  ["Источники по местам событий",EVENTS.map(c=>[c.n,c.src])],
+  ["Источники по героям",HEROES.map(h=>[h.t,h.src])],
+  ["Источники по технике",TECH.map(h=>[h.t,h.src])],
+  ["Источники по юным защитникам",(window.YP||[]).map(h=>[h.t,h.src])]];
+ blocks.forEach(([t,a])=>{const d=document.createElement("div");d.className="paper";d.style.marginTop="16px";
+  d.innerHTML="<h3>"+t+"</h3>"+ul(a.map(([n,s])=>"<b>"+n+":</b> "+s));arch.append(d)});
+})();
+show(location.hash.slice(1)||"home");
+</script>
+</body></html>
